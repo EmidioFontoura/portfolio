@@ -8,13 +8,13 @@ const contacts = [
     name: "LinkedIn",
     icon: FaLinkedin,
     color: "#0a66c2",
-    href: "https://linkedin.com/in/emidioaf",
+    href: "https://linkedin.com/in/emidiof",
   },
   {
     name: "GitHub",
     icon: FaGithub,
     color: "#ffffff",
-    href: "https://github.com/EmidioAF",
+    href: "https://github.com/EmidioFontoura",
   },
   {
     name: "Currículo",
@@ -46,7 +46,7 @@ const contacts = [
     name: "Instagram",
     icon: FaInstagram,
     color: "#e4405f",
-    href: "https://instagram.com/emidio.angelotti",
+    href: "https://www.instagram.com/emidio_fontoura/",
   },
   {
     name: "Twitter / X",

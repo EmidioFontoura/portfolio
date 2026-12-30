@@ -4,17 +4,27 @@ import pucprLogo from "../assets/logos/pucpr.png";
 import ufprLogo from "../assets/logos/ufpr.png";
 import asppLogo from "../assets/logos/aspp.png";
 import compasaLogo from "../assets/logos/compasa.png";
+import tjprLogo from "../assets/logos/tjpr.png";
 import usePopover from "../hooks/usePopover";
 
 const items = [
-    {
+  {
+    logo: "TJ",
+    logoImg: tjprLogo,
+    title: "Estagiário",
+    role: "Tribunal de Justiça do Paraná - CQ-DAT",
+    dates: "11/2026 atual",
+    summary:
+     " Atuando e realizando suporte técnico de nível 1, atendendo diagnósticos iniciais de incidentes e triagem de chamados para servidores e magistrados. No dia a dia, utilizo sistemas corporativos para atendimento de demandas, suporte a ambientes e direcionamento técnico para as áreas especializadas de infraestrutura e sistemas.",
+  },
+  {
     logo: "CP",
     logoImg: compasaLogo,
     title: "Estagiário",
     role: "Compasa do Brasil - Engenharia e Empreendimentos",
     dates: "07/2026 - 10/2026",
     summary:
-      "Atuo como suporte N1 e N2, configuração de computadores, Active Directory e Microsoft 365. Desenvolvo também automações em PowerShell e batch.              [Desligamento do contrato em virtude de reestruturação da empresa]",
+      "Atuei como suporte N1 e N2, configuração de computadores, Active Directory e Microsoft 365. Desenvolvi também automações em PowerShell e batch.              [Desligamento do contrato em virtude de reestruturação da empresa]",
   },
   {
     logo: "TS",

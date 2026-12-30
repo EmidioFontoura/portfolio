@@ -13,7 +13,7 @@ const items = [
     logoImg: tjprLogo,
     title: "Estagiário",
     role: "Tribunal de Justiça do Paraná - CQ-DAT",
-    dates: "11/2026 atual",
+    dates: "11/2026 - atual",
     summary:
      " Atuando e realizando suporte técnico de nível 1, atendendo diagnósticos iniciais de incidentes e triagem de chamados para servidores e magistrados. No dia a dia, utilizo sistemas corporativos para atendimento de demandas, suporte a ambientes e direcionamento técnico para as áreas especializadas de infraestrutura e sistemas.",
   },
